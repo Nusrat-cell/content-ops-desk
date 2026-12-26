@@ -1,0 +1,10 @@
+sku,platform,type,due,status,owner,brief
+DE-101,amazon,update,2027-01-12,todo,Sara,Add the fifth image and refresh bullet four
+DE-102,amazon,new_listing,2027-01-20,todo,Sara,"New listing for spring, five bullets, seven images, German and French"
+DE-102,webshop,new_listing,2027-01-20,todo,Jonas,"Short title, three bullets, five images"
+DE-103,webshop,update,2027-01-08,todo,Jonas,Winter pricing text
+DE-103,3pp,new_listing,2027-01-25,todo,Sara,Marketplace copy in English and German
+DE-104,amazon,a_plus,2027-02-05,todo,Sara,A+ content with size guide
+DE-104,b2b,new_listing,2027-01-14,todo,Jonas,B2B sheet with material and wash care
+DE-105,amazon,new_listing,2027-01-10,todo,Sara,Add French and three images
+DE-105,webshop,update,2026-12-30,done,Jonas,Add Danish text
